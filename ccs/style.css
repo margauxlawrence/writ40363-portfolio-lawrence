@@ -1135,3 +1135,100 @@ footer{
   background: var(--deep-purple);
   color: var(--white);
 }
+
+
+/* ========== Resume Page ========== */
+
+.resume-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.resume-section {
+    width: 100%;
+    text-align: center;
+}
+
+.resume-section h2 {
+    margin-bottom: 1.5rem;
+}
+
+.resume-intro {
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+}
+
+.resume-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.resume-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1rem;
+    background: var(--white);
+    border: 6px solid var(--lavender);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.resume-viewer {
+    display: block;
+    width: 100%;
+    height: 1150px;
+    border: none;
+    border-radius: 6px;
+    background: var(--white);
+}
+
+.resume-note {
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.resume-note a {
+    color: var(--deep-purple);
+    font-weight: 600;
+}
+
+.nav-links a[aria-current="page"] {
+    border-bottom: 2px solid var(--deep-purple);
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 768px) {
+    .resume-page {
+        padding: 1rem;
+    }
+
+    .resume-container {
+        padding: 0.5rem;
+        border-width: 4px;
+    }
+
+    .resume-viewer {
+        height: 650px;
+    }
+
+    .resume-actions {
+        gap: 0.75rem;
+    }
+
+    .nav-container {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+}
