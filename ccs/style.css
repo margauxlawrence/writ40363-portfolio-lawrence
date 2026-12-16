@@ -1,17 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+
 :root {
-  --lavender: #C7B8EA;     /* lavender accent */
-  --deep-purple: #6B4FA3;  /* richer purple for text/nav */
-  --navy: #203864;         /* navy secondary accent */
-  --beige-bg: #F9F8F6;     /* neutral background */
-  --charcoal: #2E2E2E;     /* dark text */
-  --white: #FFFFFF;
-  --text-dark: #2E2E2E;
-  --text-muted: #555555;
-  --surface-border: #E2E2DD;
+  --sand: #D8CBB6;     /* sand accent */
+  --ink: #14283F;  /* deep navy for text/nav */
+  --navy: #35536B;         /* navy secondary accent */
+  --beige-bg: #F7F3EB;     /* neutral background */
+  --charcoal: #29323A;     /* dark text */
+  --white: #FFFDF8;
+  --text-dark: #29323A;
+  --text-muted: #505A62;
+  --surface-border: #DED6C8;
 }
 
-/* Import a lively serif for headings */
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+
 
 *{ 
   box-sizing: border-box; margin: 0; padding: 0; 
@@ -21,7 +22,7 @@ body{
   font-family: system-ui, -apple-system, sans-serif;
   line-height: 1.6;
   color: var(--text-dark);
-  background: linear-gradient(90deg, #f3effc, #dfe7f6); 
+  background: radial-gradient(circle at 1px 1px, rgba(20,40,63,0.045) 1px, transparent 1.2px), linear-gradient(120deg, #FFFDF8 0%, #F7F3EB 48%, #E5E9EA 100%); 
 }
 
 /* Use the serif font for all titles/headings to add a lively tone */
@@ -50,7 +51,7 @@ nav{
   font-size: 1.6rem;
   font-weight: bold;
   text-decoration: none;
-  color: var(--deep-purple);
+  color: var(--ink);
 }
 
 /* Make the site name use the same lively serif as headings */
@@ -69,7 +70,7 @@ nav{
 .nav-dropdown summary{
   list-style: none;
   cursor: pointer;
-  color: var(--deep-purple);
+  color: var(--ink);
   font-weight: 600;
 }
 
@@ -107,7 +108,7 @@ nav{
 }
 
 .nav-dropdown-menu a:focus{
-  background: rgba(199,184,234,0.18);
+  background: rgba(216,203,182,0.18);
 }
 
 /* Space out links inside the dropdown without affecting other nav links */
@@ -124,20 +125,20 @@ nav{
 
 nav a, .nav-links a{
   text-decoration: none;
-  color: var(--deep-purple);
+  color: var(--ink);
   font-weight: 600;
   font-size: 1.12rem;
 }
 
 nav a:hover, .nav-links a:hover{ 
-  color: var(--lavender); 
+  color: var(--navy); 
 }
 
 nav a:focus{ 
-  outline: 2px solid var(--lavender); outline-offset: 2px; 
+  outline: 2px solid var(--sand); outline-offset: 2px; 
 }
 
-/* ========== Header (lavender border card) ========== */
+/* ========== Header (sand border card) ========== */
 header{
   display: flex; 
   align-items: center; 
@@ -154,7 +155,7 @@ header{
   flex: 1; 
   padding: 3rem;
   border-radius: 12px;
-  border: 6px solid var(--lavender); /* lavender border */
+  border: 1px solid var(--sand); /* sand border */
   box-shadow: 0 2px 8px rgba(0,0,0,0.06);
 }
 
@@ -185,7 +186,7 @@ header{
   background-color: var(--white);
   padding: 3rem;
   border-radius: 12px;
-  border: 6px solid var(--lavender);
+  border: 1px solid var(--sand);
   box-shadow: 0 2px 8px rgba(0,0,0,0.06);
   width: 100%;
   max-width: none;
@@ -222,7 +223,7 @@ section h2 {
   font-size: 2.5rem;       
   margin: 0 0 3rem 0;
   position: relative;            
-  color: var(--deep-purple);
+  color: var(--ink);
 }
 
 section h2::after {
@@ -231,7 +232,7 @@ section h2::after {
   width: 60px;                     
   height: 4px;
   margin: 0.75rem auto 0;   
-  background: linear-gradient(90deg, var(--lavender) 10%, var(--navy) 100%);
+  background: linear-gradient(90deg, var(--sand) 10%, var(--navy) 100%);
   border-radius: 2px;
 }
 
@@ -241,7 +242,7 @@ p + p{
 }
 
 h1{
-  color: var(--deep-purple);
+  color: var(--ink);
   font-size: 3.75rem; 
   font-weight: 700; 
   margin-bottom: 1rem; 
@@ -251,7 +252,7 @@ h1{
 h2{
   font-size: 2rem; 
   font-weight: 600; 
-  color: var(--deep-purple);
+  color: var(--ink);
   margin-bottom: 0.8rem; 
   line-height: 1.3;
 }
@@ -336,7 +337,7 @@ p{
 }
 
 .skill-card h3{ 
-  color: var(--deep-purple); 
+  color: var(--ink); 
   margin-bottom: 0.5rem; 
   font-size: 1.05rem;
 }
@@ -367,7 +368,7 @@ p{
 .certification-card:hover{
   transform: translateY(-2px);
   box-shadow: 0 8px 18px rgba(0,0,0,0.12);
-  border-color: var(--deep-purple);
+  border-color: var(--ink);
 }
 
 .certification-media{
@@ -378,7 +379,7 @@ p{
   width: 100%;
   aspect-ratio: 4 / 3;
   overflow: hidden;
-  background: linear-gradient(135deg, #ffffff 40%, rgba(199,184,234,0.2) 100%);
+  background: linear-gradient(135deg, #ffffff 40%, rgba(216,203,182,0.2) 100%);
   text-decoration: none;
 }
 
@@ -396,7 +397,7 @@ p{
 
 .certification-preview-title{
   font-weight: 700;
-  color: var(--deep-purple);
+  color: var(--ink);
   text-align: center;
   font-size: 1.1rem;
 }
@@ -406,11 +407,11 @@ p{
 }
 
 .certification-content h3{
-  color: var(--deep-purple);
+  color: var(--ink);
   margin-bottom: 0.6rem;
 }
 
-/* ========== Projects (lavender border cards) ========== */
+/* ========== Projects (sand border cards) ========== */
 .projects-toolbar{
   display: flex;
   flex-direction: column;
@@ -432,7 +433,7 @@ p{
   border-radius: 999px;
   border: 1px solid var(--surface-border);
   background: var(--white);
-  color: var(--deep-purple);
+  color: var(--ink);
   font-weight: 600;
   box-shadow: 0 2px 6px rgba(0,0,0,0.06);
 }
@@ -462,7 +463,7 @@ p{
 .projects-hero-content{
   padding: 2.5rem;
   border-radius: 24px;
-  background: linear-gradient(135deg, rgba(255,255,255,0.96), rgba(199,184,234,0.9));
+  background: linear-gradient(135deg, rgba(255,255,255,0.96), rgba(216,203,182,0.55));
   border: 1px solid var(--surface-border);
   box-shadow: 0 12px 30px rgba(0,0,0,0.08);
   text-align: center;
@@ -478,7 +479,7 @@ p{
   letter-spacing: 0.16em;
   font-size: 0.8rem;
   font-weight: 700;
-  color: var(--deep-purple);
+  color: var(--ink);
   margin-bottom: 0.75rem;
 }
 
@@ -560,7 +561,7 @@ p{
 .project-card{
   padding: 2rem; 
   background: var(--white);
-  border: 6px solid var(--lavender); /* lavender border */
+  border: 1px solid var(--sand); /* sand border */
   border-radius: 12px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.08);
   transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
@@ -569,11 +570,11 @@ p{
 .project-card:hover{
   transform: translateY(-2px);
   box-shadow: 0 8px 18px rgba(0,0,0,0.12);
-  border-color: var(--deep-purple);
+  border-color: var(--ink);
 }
 
 .project-card h3{ 
-  color: var(--deep-purple); 
+  color: var(--ink); 
   margin-bottom: 1rem; 
 }
 
@@ -587,8 +588,8 @@ p{
   padding: 0.35rem 0.8rem;
   border-radius: 999px;
   margin-bottom: 0.9rem;
-  background: rgba(107, 79, 163, 0.12);
-  color: var(--deep-purple);
+  background: rgba(20, 40, 63, 0.12);
+  color: var(--ink);
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -663,11 +664,11 @@ p{
 }
 
 .btn-primary{
-  background: var(--deep-purple); 
+  background: var(--ink); 
   color: var(--white);
 }
 
-.btn-primary:hover{ background: var(--lavender); box-shadow: 0 6px 14px rgba(0,0,0,0.12); transform: translateY(-1px); }
+.btn-primary:hover{ background: var(--navy); box-shadow: 0 6px 14px rgba(0,0,0,0.12); transform: translateY(-1px); }
 .btn-primary:focus{ outline: 3px solid var(--navy); outline-offset: 2px; }
 .btn-primary:active{ transform: translateY(0); box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
 
@@ -789,7 +790,7 @@ footer{
   width: 100%;
   height: 100%;
   object-fit: contain;
-  background: linear-gradient(135deg, #ffffff 40%, rgba(199,184,234,0.12) 100%);
+  background: linear-gradient(135deg, #ffffff 40%, rgba(216,203,182,0.12) 100%);
 }
 
 .malik-carousel-nav{
@@ -802,7 +803,7 @@ footer{
   border-radius: 999px;
   border: none;
   background: rgba(255,255,255,0.92);
-  color: var(--deep-purple);
+  color: var(--ink);
   font-size: 1.8rem;
   font-weight: 700;
   line-height: 1;
@@ -823,7 +824,7 @@ footer{
   padding: 0.35rem 0.65rem;
   border-radius: 999px;
   background: rgba(255,255,255,0.9);
-  color: var(--deep-purple);
+  color: var(--ink);
   font-size: 0.8rem;
   font-weight: 700;
 }
@@ -841,8 +842,8 @@ footer{
 }
 
 .malik-gallery-thumb.is-active{
-  border-color: var(--deep-purple);
-  box-shadow: 0 0 0 2px rgba(107, 79, 163, 0.12), 0 6px 14px rgba(0,0,0,0.12);
+  border-color: var(--ink);
+  box-shadow: 0 0 0 2px rgba(20, 40, 63, 0.12), 0 6px 14px rgba(0,0,0,0.12);
 }
 
 .malik-gallery-thumb img{
@@ -880,7 +881,7 @@ footer{
   border: 1px solid var(--surface-border);
   box-shadow: 0 2px 6px rgba(0,0,0,0.06);
   aspect-ratio: 4 / 3;
-  background: linear-gradient(135deg, #ffffff 40%, rgba(199,184,234,0.2) 100%);
+  background: linear-gradient(135deg, #ffffff 40%, rgba(216,203,182,0.2) 100%);
   max-width: 300px; /* match brochure thumb size */
   justify-self: center; /* center within the project card */
 }
@@ -995,7 +996,7 @@ footer{
 .thumb:hover img, .thumb:focus img{ transform: scale(1.03); }
 .thumb:hover, .thumb:focus{
   box-shadow: 0 8px 18px rgba(0,0,0,0.12);
-  outline: 2px solid var(--deep-purple); 
+  outline: 2px solid var(--ink); 
   outline-offset: 2px;
 }
 
@@ -1036,7 +1037,7 @@ footer{
   position: relative;
   border-radius: 12px;
   border: 1px solid var(--surface-border);
-  background: linear-gradient(135deg, #ffffff 40%, rgba(199,184,234,0.25) 100%);
+  background: linear-gradient(135deg, #ffffff 40%, rgba(216,203,182,0.25) 100%);
   box-shadow: 0 2px 6px rgba(0,0,0,0.06);
   aspect-ratio: 4/3;
   cursor: pointer;
@@ -1075,7 +1076,7 @@ footer{
 #projects .project-media .thumb:hover,
 #projects .project-media .thumb:focus{
   box-shadow: 0 8px 18px rgba(0,0,0,0.12);
-  outline: 2px solid var(--deep-purple);
+  outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
 
@@ -1121,7 +1122,7 @@ footer{
 
 .pdf-title {
   font-weight: 700;
-  color: var(--deep-purple);
+  color: var(--ink);
 }
 
 .pdf-chip {
@@ -1132,103 +1133,58 @@ footer{
   line-height: 1;
   padding: 0.3rem 0.5rem;
   border-radius: 999px;
-  background: var(--deep-purple);
+  background: var(--ink);
   color: var(--white);
 }
 
+/* ========== Editorial refinements ========== */
+body {
+  background-size: 20px 20px, cover;
+  background-attachment: scroll, fixed;
+  min-height: 100vh;
+}
+nav { background: var(--white); }
+.nav-container { max-width: 1440px; margin: 0 auto; gap: 1.5rem; }
+.nav-links { align-items: center; flex-wrap: wrap; gap: clamp(0.8rem, 2vw, 2rem); }
+.nav-links a, .nav-dropdown summary { font-size: 1rem; }
+.nav-links a[aria-current="page"] { border-bottom: 2px solid var(--ink); }
+.header_text, .about-text, .project-card { box-shadow: 0 8px 28px rgba(20,40,63,0.07); }
+section h2::after { background: linear-gradient(90deg, var(--ink), var(--sand)); }
+.btn-primary { background: var(--ink); color: #fff; }
+.btn-primary:hover { background: var(--navy); color: #fff; }
+.project-content ul { padding-left: 1.25rem; margin: 0 0 1rem; color: var(--text-muted); }
 
 /* ========== Resume Page ========== */
+.resume-page { max-width: 1100px; margin: 0 auto; padding: 2rem; grid-template-columns: minmax(0, 1fr); }
+.resume-section { width: 100%; text-align: center; }
+.resume-section h2 { margin-bottom: 1.5rem; }
+.resume-intro { color: var(--text-muted); margin-bottom: 1.5rem; }
+.resume-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem; }
+.resume-container { width: 100%; max-width: 900px; margin: 0 auto; padding: 1rem; background: var(--white); border: 1px solid var(--sand); border-radius: 12px; box-shadow: 0 8px 28px rgba(20,40,63,0.08); }
+.resume-viewer { display: block; width: 100%; height: 1150px; border: none; border-radius: 6px; background: var(--white); }
+.resume-note { margin-top: 1.5rem; font-size: 0.9rem; color: var(--text-muted); }
+.resume-note a { color: var(--ink); font-weight: 600; }
 
-.resume-page {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 2rem;
+@media (max-width: 900px) {
+  .nav-container { flex-wrap: wrap; gap: 1rem; }
+  .nav-links { gap: 1rem; }
 }
-
-.resume-section {
-    width: 100%;
-    text-align: center;
-}
-
-.resume-section h2 {
-    margin-bottom: 1.5rem;
-}
-
-.resume-intro {
-    color: var(--text-muted);
-    margin-bottom: 1.5rem;
-}
-
-.resume-actions {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 1rem;
-    margin-bottom: 2rem;
-}
-
-.resume-container {
-    width: 100%;
-    max-width: 900px;
-    margin: 0 auto;
-    padding: 1rem;
-    background: var(--white);
-    border: 6px solid var(--lavender);
-    border-radius: 12px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-}
-
-.resume-viewer {
-    display: block;
-    width: 100%;
-    height: 1150px;
-    border: none;
-    border-radius: 6px;
-    background: var(--white);
-}
-
-.resume-note {
-    margin-top: 1.5rem;
-    font-size: 0.9rem;
-    color: var(--text-muted);
-}
-
-.resume-note a {
-    color: var(--deep-purple);
-    font-weight: 600;
-}
-
-.nav-links a[aria-current="page"] {
-    border-bottom: 2px solid var(--deep-purple);
-}
-
-/* Mobile adjustments */
-
 @media (max-width: 768px) {
-    .resume-page {
-        padding: 1rem;
-    }
-
-    .resume-container {
-        padding: 0.5rem;
-        border-width: 4px;
-    }
-
-    .resume-viewer {
-        height: 650px;
-    }
-
-    .resume-actions {
-        gap: 0.75rem;
-    }
-
-    .nav-container {
-        flex-wrap: wrap;
-        gap: 1rem;
-    }
-
-    .nav-links {
-        flex-wrap: wrap;
-        gap: 1rem;
-    }
+  nav { padding: 1rem; }
+  header { flex-direction: column; min-height: auto; padding: 1.5rem 1rem; gap: 1rem; }
+  .header_text, .header_pic { width: 100%; padding: 1.5rem; min-height: auto; }
+  .header_pic img { max-height: 420px; }
+  h1 { font-size: clamp(2rem, 8vw, 3rem); }
+  section h2 { font-size: 2rem; }
+  main, .resume-page { padding: 0 1rem; }
+  .about-text, .project-card { padding: 1.25rem; }
+  .resume-container { padding: 0.5rem; }
+  .resume-viewer { height: 650px; }
+  .resume-actions { gap: 0.75rem; }
+  .projects-hero { min-height: auto; padding: 1.5rem 1rem; }
+  .projects-hero-content { padding: 1.5rem; }
+  .projects-page-main { padding: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
 }
